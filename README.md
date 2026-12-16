@@ -4,7 +4,7 @@ API REST de gestión de clientes, productos y pedidos con control transaccional 
 
 ## Demo en vivo
 
-- **Swagger UI:** `[https://orderflow-api-ayh7.onrender.com/swagger-ui.html](https://orderflow-api-ayh7.onrender.com/swagger-ui.html)`
+- **Swagger UI:** [https://orderflow-api-ayh7.onrender.com/swagger-ui.html](https://orderflow-api-ayh7.onrender.com/swagger-ui.html)
 - **Credenciales de prueba:**
   - `ADMIN`: `admin@orderflow.com` / `admin123` (puede crear productos, listar clientes y confirmar pedidos)
   - `USER`: `user@orderflow.com` / `user123` (puede consultar catálogo, crear pedidos y cancelar)
