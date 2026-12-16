@@ -69,4 +69,3 @@ docker compose up -d postgres
 | `DB_USER` | Usuario de la base de datos | `orderflow_user` |
 | `DB_PASSWORD` | Contraseña de la base de datos | `orderflow_pass` |
 | `JWT_SECRET` | Clave secreta para firmar tokens HS256 (mín. 32 caracteres) | Clave de desarrollo |
-docker compose up --build
