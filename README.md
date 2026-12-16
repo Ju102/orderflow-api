@@ -39,6 +39,34 @@ API REST de gestión de clientes, productos y pedidos con control transaccional 
 
 ## Ejecución en local
 
-### Con Docker Compose (API + PostgreSQL)
+### Opción 1: Todo el entorno con Docker Compose (API + PostgreSQL)
+
 ```bash
+docker compose up --build
+```
+
+Swagger quedará disponible en `http://localhost:8080/swagger-ui.html`.
+
+### Opción 2: Solo PostgreSQL en Docker + API en local
+
+```bash
+docker compose up -d postgres
+./mvnw spring-boot:run
+```
+
+### Ejecutar tests unitarios
+
+```bash
+./mvnw test
+```
+
+## Variables de entorno
+
+| Variable | Descripción | Valor por defecto (local) |
+| :--- | :--- | :--- |
+| `PORT` | Puerto HTTP de la aplicación | `8080` |
+| `DB_URL` | Cadena JDBC de PostgreSQL | `jdbc:postgresql://localhost:5432/orderflow_db` |
+| `DB_USER` | Usuario de la base de datos | `orderflow_user` |
+| `DB_PASSWORD` | Contraseña de la base de datos | `orderflow_pass` |
+| `JWT_SECRET` | Clave secreta para firmar tokens HS256 (mín. 32 caracteres) | Clave de desarrollo |
 docker compose up --build
